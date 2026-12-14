@@ -1,0 +1,17 @@
+name: omnieng-ple-harness
+version: "1.0.0"
+author: "Saleh El-Montaser Bellah Saleh (UFE Engineering)"
+license: "MIT"
+model: "google-cloud/gemini-2.5-pro"
+supported_models:
+  - "google-cloud/gemini-2.5-pro"
+  - "google-cloud/claude-opus-4"
+  - "google-cloud/gemma-3-27b-it"
+  - "google-cloud/gpt-oss-120b"
+entrypoint: "python3 harness.py"
+timeout_minutes: 360
+features:
+  epistemic_constraint_ledger: true
+  deterministic_physics_verifier: true
+  multimodal_cad_tiling: true
+  xlsx_formula_pre_audit: true
